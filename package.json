@@ -1,0 +1,15 @@
+{
+  "name": "the-black-line-bot",
+  "version": "1.0.0",
+  "description": "FiveM Discord attendance bot for THE BLACK LINE",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "deploy": "node deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "better-sqlite3": "^11.8.1",
+    "dotenv": "^16.4.7"
+  }
+}
